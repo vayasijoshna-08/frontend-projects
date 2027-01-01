@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Management Portal">
+    <title>Student Management Portal</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Student Management Portal</h1>
+        <p>Welcome to our College Student Portal</p>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#registration">Registration</a> |
+            <a href="#students">Students</a> |
+            <a href="#feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Manage student information and academic details.</p>
+
+            <h3>Portal Statistics</h3>
+            <ul>
+                <li>Total Students: 500</li>
+                <li>Courses: 8</li>
+                <li>Departments: 5</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- REGISTRATION FORM -->
+        <section id="registration">
+
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your name" required
+                        minlength="3">
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter email" required>
+                    <br><br>
+
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone"
+                        pattern="[0-9]{10}"
+                        placeholder="10 digit number" required>
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                    <br><br>
+
+                    <label>Gender:</label>
+                    <input type="radio" name="gender" value="male">
+                    Male
+                    <input type="radio" name="gender" value="female">
+                    Female
+                    <input type="radio" name="gender" value="other">
+                    Other
+                    <br><br>
+
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address"
+                        rows="4" cols="30"
+                        placeholder="Enter address"></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Academic Information</legend>
+
+                    <label for="roll">Roll Number:</label>
+                    <input type="text" id="roll" name="roll" required>
+                    <br><br>
+
+                    <label for="department">Department:</label>
+
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="cse">Computer Science</option>
+                        <option value="aiml">AI & ML</option>
+                        <option value="ece">ECE</option>
+                        <option value="eee">EEE</option>
+                        <option value="civil">Civil</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="year">Academic Year:</label>
+                    <select id="year" name="year">
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="cgpa">CGPA:</label>
+                    <input type="number" id="cgpa" name="cgpa"
+                        min="0" max="10" step="0.01">
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Technical Skills</legend>
+
+                    <input type="checkbox" name="skills" value="html">
+                    HTML
+
+                    <input type="checkbox" name="skills" value="css">
+                    CSS
+
+                    <input type="checkbox" name="skills" value="javascript">
+                    JavaScript
+
+                    <input type="checkbox" name="skills" value="python">
+                    Python
+
+                    <br><br>
+
+                    <label for="interest">Interested Course:</label>
+                    <input list="courses" id="interest" name="interest">
+
+                    <datalist id="courses">
+                        <option value="Full Stack Development">
+                        <option value="Artificial Intelligence">
+                        <option value="Machine Learning">
+                        <option value="Data Science">
+                    </datalist>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Documents</legend>
+
+                    <label for="photo">Upload Photo:</label>
+                    <input type="file" id="photo" name="photo"
+                        accept="image/*">
+                    <br><br>
+
+                    <label for="resume">Upload Resume:</label>
+                    <input type="file" id="resume" name="resume"
+                        accept=".pdf,.doc,.docx">
+                </fieldset>
+
+                <br>
+
+                <input type="checkbox" id="agree" required>
+                <label for="agree">
+                    I confirm that the information is correct.
+                </label>
+
+                <br><br>
+
+                <button type="submit">Register Student</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- STUDENT TABLE -->
+        <section id="students">
+
+            <h2>Student Records</h2>
+
+            <table border="1" cellpadding="10">
+
+                <caption>Registered Students Details</caption>
+
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>CGPA</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Joshna</td>
+                        <td>CSE AI-ML</td>
+                        <td>9.2</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Priya</td>
+                        <td>CSE</td>
+                        <td>8.9</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Rahul</td>
+                        <td>ECE</td>
+                        <td>8.5</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5">
+                            Total Registered Students: 3
+                        </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- PROGRESS -->
+        <section>
+            <h2>Course Completion</h2>
+
+            <label>HTML:</label>
+            <progress value="100" max="100"></progress>
+
+            <br><br>
+
+            <label>CSS:</label>
+            <progress value="80" max="100"></progress>
+
+            <br><br>
+
+            <label>JavaScript:</label>
+            <progress value="30" max="100"></progress>
+
+        </section>
+
+        <hr>
+
+        <!-- FAQ -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>How to register?</summary>
+                <p>Fill in the student registration form.</p>
+            </details>
+
+            <details>
+                <summary>Can I update my details?</summary>
+                <p>Contact the college administration.</p>
+            </details>
+
+        </section>
+
+        <hr>
+
+        <!-- FEEDBACK -->
+        <section id="feedback">
+
+            <h2>Feedback Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="feedback-email">Email:</label>
+                <input type="email" id="feedback-email" required>
+
+                <br><br>
+
+                <label for="rating">Rate our portal:</label>
+
+                <select id="rating">
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Poor</option>
+                </select>
+
+                <br><br>
+
+                <label for="comments">Your Feedback:</label>
+                <textarea id="comments" rows="4"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Student Management Portal</h3>
+        <p>Email: college@example.com</p>
+        <p>Phone: 9876543210</p>
+        <p>&copy; 2027 Student Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
